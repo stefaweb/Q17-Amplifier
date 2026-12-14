@@ -1,6 +1,7 @@
 # Q17-Mini version 3.1 (104W @ 8 Ohms)</b><br>
 
-![Q17-Mini-3 0-wood](https://github.com/stefaweb/Q17-Amplifier/assets/12907102/68a157e1-7c4c-4b81-8558-91945bf384a3)
+<img width="2635" height="1929" alt="Q1-Mini-3 1_proto" src="https://github.com/user-attachments/assets/843ff7a2-a5b2-4e97-8780-e8add13a761b" />
+
 
 <b>Technical specifications:</b>
 
@@ -30,7 +31,6 @@ Read the CHANGELOG file to know what's new.
 <br>
 <br>
 
-<img width="2635" height="1929" alt="Q1-Mini-3 1_proto" src="https://github.com/user-attachments/assets/843ff7a2-a5b2-4e97-8780-e8add13a761b" />
 
 <img width="3273" height="2246" alt="Q17-Mini-schematic" src="https://github.com/user-attachments/assets/d31573e3-e0b2-4e77-87a5-9e6b9813031a" />
 
