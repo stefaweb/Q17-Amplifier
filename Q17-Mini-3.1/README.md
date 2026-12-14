@@ -34,21 +34,21 @@ Read the CHANGELOG file to know what's new.
 
 ![Q17-Mini-schematic](https://github.com/user-attachments/assets/dad67191-b7d5-45c5-8934-e7b9af6889f9)
 
-![Q17-Mini-3 0-spectrum](https://github.com/user-attachments/assets/d7d05a89-988f-4f1e-bf39-596947bb1929)
+<img width="2066" height="928" alt="Q17-3 1_C7-QA403_REW-1W_SPECTRUM" src="https://github.com/user-attachments/assets/c151f4c8-7099-4699-ad7e-9cfb8a6d9fd9" />
 
-![Q17-Mini-3 0_band](https://github.com/user-attachments/assets/c2675ce2-e18e-479c-883b-971517f79069)
+<img width="1272" height="659" alt="Q17-3 1_C7-QA403_REW-1W_RTA" src="https://github.com/user-attachments/assets/18e932de-6b25-4452-abde-0793f178de17" />
 
-![Q17-Mini-3 0_sweep_1W_configA4](https://github.com/user-attachments/assets/7ae4ac14-7593-4dd4-a049-7a254f943409)
+<img width="2066" height="914" alt="Q17-3 1_C7-QA403_REW-1W_THD" src="https://github.com/user-attachments/assets/a06d6679-aefd-4b77-a84d-8e3f9101323e" />
 
 PCB size: 95 mm * 75 mm
-
-<img width="1676" height="1134" alt="Q17-Mini-PCB-FRONT" src="https://github.com/user-attachments/assets/d6944612-d5e8-49f1-a0c1-476a7aab9702" />
-
-<img width="1676" height="1134" alt="Q17-Mini-PCB-BACK" src="https://github.com/user-attachments/assets/a278e257-2707-41ff-9078-4cdd7b67263a" />
 
 <img width="1656" height="1120" alt="Q17-Mini-3D-FRONT" src="https://github.com/user-attachments/assets/067a5cd3-259f-4aad-b941-8fdd5e137cfc" />
 
 <img width="1656" height="1120" alt="Q17-Mini-3D-BACK" src="https://github.com/user-attachments/assets/f76c310f-3cab-4db8-ab5f-73538d0aa2fd" />
+
+<img width="1676" height="1134" alt="Q17-Mini-PCB-FRONT" src="https://github.com/user-attachments/assets/d6944612-d5e8-49f1-a0c1-476a7aab9702" />
+
+<img width="1676" height="1134" alt="Q17-Mini-PCB-BACK" src="https://github.com/user-attachments/assets/a278e257-2707-41ff-9078-4cdd7b67263a" />
 
 Drilling for Q17-Mini
 ![Drilling diagram Q17-Mini v3](https://github.com/user-attachments/assets/5f83658a-898b-4e74-b1a0-8d4a3226192d)
