@@ -42,19 +42,16 @@ Read the CHANGELOG file to know what's new.
 
 PCB size: 95 mm * 75 mm
 
-![Q17-Mini-3D-FRONT](https://github.com/user-attachments/assets/9b19763b-4e7e-4e71-8ad4-fd29a436c59d)
+<img width="1676" height="1134" alt="Q17-Mini-PCB-FRONT" src="https://github.com/user-attachments/assets/d6944612-d5e8-49f1-a0c1-476a7aab9702" />
 
-![Q17-Mini-3D-BACK](https://github.com/user-attachments/assets/24c6fa90-3f6a-40e8-abbc-7dc471d6af1e)
+<img width="1676" height="1134" alt="Q17-Mini-PCB-BACK" src="https://github.com/user-attachments/assets/a278e257-2707-41ff-9078-4cdd7b67263a" />
 
-![Q17-Mini-PCB-FRONT](https://github.com/user-attachments/assets/13a50873-2284-4ac9-8d33-eaee061d68ae)
+<img width="1656" height="1120" alt="Q17-Mini-3D-FRONT" src="https://github.com/user-attachments/assets/067a5cd3-259f-4aad-b941-8fdd5e137cfc" />
 
-![Q17-Mini-PCB-BACK](https://github.com/user-attachments/assets/06b4eb5b-596e-474f-af33-c443233b57d5)
+<img width="1656" height="1120" alt="Q17-Mini-3D-BACK" src="https://github.com/user-attachments/assets/f76c310f-3cab-4db8-ab5f-73538d0aa2fd" />
 
 Drilling for Q17-Mini
 ![Drilling diagram Q17-Mini v3](https://github.com/user-attachments/assets/5f83658a-898b-4e74-b1a0-8d4a3226192d)
-
-
-
 
 
 
