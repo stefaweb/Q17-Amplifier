@@ -9,11 +9,11 @@ Use KiCad to open and edit source files. The great KiCad software can be <a href
 
 The first version of the board was released on December 8, 2021.
 
-Version 3.0.4 was published on October 7, 2024.
+Version 3.1 was published on December 14, 2026.
 
 All files are located in Q17-Mini-3.0 directory. Old version are located in Q17-Mini Archives directory.
 
-Q17-Mini v3.0 (95x75mm, 2 Oz PCB)
+Q17-Mini v3.1 (95x75mm, 2 Oz PCB)
 ![Q17-Mini-3 0-wood](https://github.com/stefaweb/Q17-Amplifier/assets/12907102/68a157e1-7c4c-4b81-8558-91945bf384a3)
 
 <b>Q17-TURBO project (150W @ 8 Ohms)</b>
