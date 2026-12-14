@@ -5,7 +5,7 @@
 
 <b>Technical specifications:</b>
 
-THD: 0.011%<br>
+THD: 0.0036%<br>
 SNR : 118 dB<br>
 Max power at 50V DC now 104W (28Vrms). Clipping occurs at 114W.
 Intermodulation distortion: 0,001%<br>
