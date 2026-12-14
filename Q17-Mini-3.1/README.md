@@ -28,7 +28,6 @@ Version 3.1 was published on December 14, 2026.
 Read the CHANGELOG file to know what's new.
 
 <br>
-<br>
 
 <img width="3273" height="2246" alt="Q17-Mini-schematic" src="https://github.com/user-attachments/assets/d31573e3-e0b2-4e77-87a5-9e6b9813031a" />
 
