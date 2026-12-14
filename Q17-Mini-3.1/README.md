@@ -17,7 +17,7 @@ DC offset at output: 1mV with OPA1611, 0mV with OPA828.<br>
 Power supply : 50Vdc<br>
 Idle consumption: 9W
 
-These measurements were made with amateur measuring equipment. It is better to take them as an indication than as safe values. 
+These measurements were made with QuantAsylum QA403 audio measuring equipment with dedicated QuantAsylum software and REW.
 <br>
 <br>
 The first version of the board was released on December 8, 2021.
