@@ -30,13 +30,13 @@ Read the CHANGELOG file to know what's new.
 <br>
 <br>
 
-![Q17-Mini-3 0-stereo](https://github.com/stefaweb/Q17-Amplifier/assets/12907102/6ebd8f31-758f-45a4-9b8a-f3d3397181cd)
+<img width="2635" height="1929" alt="Q1-Mini-3 1_proto" src="https://github.com/user-attachments/assets/843ff7a2-a5b2-4e97-8780-e8add13a761b" />
 
-![Q17-Mini-schematic](https://github.com/user-attachments/assets/dad67191-b7d5-45c5-8934-e7b9af6889f9)
-
-<img width="2066" height="928" alt="Q17-3 1_C7-QA403_REW-1W_SPECTRUM" src="https://github.com/user-attachments/assets/c151f4c8-7099-4699-ad7e-9cfb8a6d9fd9" />
+<img width="3273" height="2246" alt="Q17-Mini-schematic" src="https://github.com/user-attachments/assets/d31573e3-e0b2-4e77-87a5-9e6b9813031a" />
 
 <img width="1272" height="659" alt="Q17-3 1_C7-QA403_REW-1W_RTA" src="https://github.com/user-attachments/assets/18e932de-6b25-4452-abde-0793f178de17" />
+
+<img width="2066" height="928" alt="Q17-3 1_C7-QA403_REW-1W_SPECTRUM" src="https://github.com/user-attachments/assets/c151f4c8-7099-4699-ad7e-9cfb8a6d9fd9" />
 
 <img width="2066" height="914" alt="Q17-3 1_C7-QA403_REW-1W_THD" src="https://github.com/user-attachments/assets/a06d6679-aefd-4b77-a84d-8e3f9101323e" />
 
